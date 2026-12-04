@@ -1,0 +1,12 @@
+# Temporary and local files
+test_connection.php
+.DS_Store
+Thumbs.db
+
+# Environment and secret files
+.env
+.env.*
+
+# Dependencies
+vendor/
+node_modules/
