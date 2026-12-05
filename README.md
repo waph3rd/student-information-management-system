@@ -14,18 +14,18 @@ The system stores the following student information:
 
 ## Group Information
 
-**Group Number:** [Enter Group Number]
+Group Number: 16
 
-**Section:** [Enter Section]
+Section: 3N
 
 ## Group Members and Responsibilities
 
 | Member | Name | Assigned Responsibility |
 |---|---|---|
-| Member 1 | [Name] | Database and CREATE |
-| Member 2 | [Name] | READ and SEARCH |
-| Member 3 | [Name] | UPDATE |
-| Member 4 | [Name] | DELETE and Integration |
+| Member 1 | Apherdithe Aboy | Database and CREATE &  DELETE and Integration |
+| Member 2 | Junilee Galliasto | READ and SEARCH |
+| Member 3 | Monica Hiblawan | UPDATE |
+
 
 ## Technologies Used
 
@@ -45,9 +45,9 @@ The system stores the following student information:
 3. Open phpMyAdmin at `http://localhost/phpmyadmin`.
 4. Create a database named `student_management`.
 5. Select the database.
-6. Click the **Import** tab.
+6. Click the Import tab.
 7. Choose the provided `database.sql` file.
-8. Click **Import** or **Go** to create the table and import the sample records.
+8. Click Import or Go to create the table and import the sample records.
 
 ## How to Run the Application
 
@@ -70,4 +70,4 @@ The system stores the following student information:
 
 ## GitHub Repository
 
-**Repository Link:** [Insert your GitHub repository link here]
+Repository Link:  https://github.com/waph3rd/student-information-management-system.git
