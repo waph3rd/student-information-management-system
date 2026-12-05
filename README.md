@@ -22,10 +22,7 @@ Section: 3N
 
 | Member | Name | Assigned Responsibility |
 |---|---|---|
-| Member 1 | Apherdithe Aboy | Database and CREATE &  DELETE and Integration |
-| Member 2 | Junilee Galliasto | READ and SEARCH |
-| Member 3 | Monica Hiblawan | UPDATE |
-
+| Member 1 | Apherdithe Aboy | Database and CREATE, READ, SEARCH, UPDATE, DELETE and Integration |
 
 ## Technologies Used
 
